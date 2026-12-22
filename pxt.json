@@ -1,0 +1,25 @@
+{
+    "name": "sound-note",
+    "version": "0.1.0",
+    "description": "Detect the pitch and note of a sound with the micro:bit V2 microphone",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "README.md",
+        "sound-note.ts",
+        "sound-note.cpp",
+        "pitch.h"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "supportedTargets": [
+        "microbit"
+    ],
+    "disablesVariants": [
+        "mbdal"
+    ],
+    "public": true
+}
